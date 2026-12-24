@@ -1,5 +1,12 @@
 # galaxybook4-battery-fix
 
+<p align="center"><img src="docs/hero.webp" alt="Galaxy Book4 Ultra on Linux: four speakers, hi-res headphones, automatic brightness and battery detection" width="720"></p>
+
+[![Samsung Galaxy Book4 Ultra, model 960XGL](https://img.shields.io/badge/Galaxy%20Book4%20Ultra-960XGL-1428a0?logo=samsung&logoColor=white)](#requirements)
+[![Linux kernel 6.8 or later](https://img.shields.io/badge/Linux%20kernel-6.8%2B-f5a800?logo=linux&logoColor=white)](#requirements)
+[![Fedora, Debian, Ubuntu, Arch and openSUSE](https://img.shields.io/badge/distributions-Fedora%20%7C%20Debian%20%7C%20Ubuntu%20%7C%20Arch%20%7C%20openSUSE-lightgrey)](#install)
+[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
+
 Makes Linux detect the battery of the Samsung Galaxy Book4 Ultra when the
 laptop is started on battery power. Without it, a start without the charger
 leaves the desktop with no battery indicator, no charge level and no AC
