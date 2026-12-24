@@ -1,6 +1,6 @@
 # galaxybook4-battery-fix
 
-<p align="center"><img src="docs/hero.webp" alt="Galaxy Book4 Ultra on Linux: four speakers, hi-res headphones, automatic brightness and battery detection" width="720"></p>
+<p align="center"><img src="docs/hero.webp" alt="galaxybook4-battery-fix: battery and AC adapter of the Galaxy Book4 Ultra detected on Linux after a start on battery power" width="720"></p>
 
 [![Samsung Galaxy Book4 Ultra, model 960XGL](https://img.shields.io/badge/Galaxy%20Book4%20Ultra-960XGL-1428a0?logo=samsung&logoColor=white)](#requirements)
 [![Linux kernel 6.8 or later](https://img.shields.io/badge/Linux%20kernel-6.8%2B-f5a800?logo=linux&logoColor=white)](#requirements)
